@@ -1,0 +1,14 @@
+/Users/jfarias/Documents/Git/examples-capitalone/bin/Debug/net10.0/examples-capitalone
+/Users/jfarias/Documents/Git/examples-capitalone/bin/Debug/net10.0/examples-capitalone.deps.json
+/Users/jfarias/Documents/Git/examples-capitalone/bin/Debug/net10.0/examples-capitalone.runtimeconfig.json
+/Users/jfarias/Documents/Git/examples-capitalone/bin/Debug/net10.0/examples-capitalone.dll
+/Users/jfarias/Documents/Git/examples-capitalone/bin/Debug/net10.0/examples-capitalone.pdb
+/Users/jfarias/Documents/Git/examples-capitalone/obj/Debug/net10.0/examples-capitalone.GeneratedMSBuildEditorConfig.editorconfig
+/Users/jfarias/Documents/Git/examples-capitalone/obj/Debug/net10.0/examples-capitalone.AssemblyInfoInputs.cache
+/Users/jfarias/Documents/Git/examples-capitalone/obj/Debug/net10.0/examples-capitalone.AssemblyInfo.cs
+/Users/jfarias/Documents/Git/examples-capitalone/obj/Debug/net10.0/examples-capitalone.csproj.CoreCompileInputs.cache
+/Users/jfarias/Documents/Git/examples-capitalone/obj/Debug/net10.0/examples-capitalone.dll
+/Users/jfarias/Documents/Git/examples-capitalone/obj/Debug/net10.0/refint/examples-capitalone.dll
+/Users/jfarias/Documents/Git/examples-capitalone/obj/Debug/net10.0/examples-capitalone.pdb
+/Users/jfarias/Documents/Git/examples-capitalone/obj/Debug/net10.0/examples-capitalone.genruntimeconfig.cache
+/Users/jfarias/Documents/Git/examples-capitalone/obj/Debug/net10.0/ref/examples-capitalone.dll
