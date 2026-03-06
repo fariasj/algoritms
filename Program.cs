@@ -25,7 +25,7 @@ medianFinder.FindMedian(); // return 2.0
 
 //** Arrays **/
 
-Console.WriteLine(ExamplesArrays.numberHappy());
+Console.WriteLine(EHashmap.numberHappy());
 //Console.WriteLine(ExamplesArrays.jumpGame2([2,3,1,1,4]));
 //Console.WriteLine(ExamplesArrays.jumpGame2([2,3,0,1,4]));
 //Console.WriteLine(ExamplesArrays.maxSubArray([-2,1,-3,4,-1,2,1,-5,4]));
